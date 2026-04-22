@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResQFund | Disaster Relief & Transparency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="p-6 bg-white shadow-md flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">ResQFund</h1>
+        <div class="space-x-4">
+            <a href="#about" class="hover:text-blue-600">About</a>
+            <a href="#donate" class="bg-blue-600 text-white px-4 py-2 rounded">Donate Now</a>
+        </div>
+    </nav>
+
+    <header class="py-20 text-center bg-blue-50">
+        <h2 class="text-5xl font-extrabold mb-4">Rapid Response for Natural Disasters</h2>
+        <p class="text-xl text-gray-600 mb-8">Transparent giving. 90% goes to the cause, 10% sustains our operations.</p>
+    </header>
+
+    <section id="about" class="py-16 max-w-4xl mx-auto px-6">
+        <h3 class="text-3xl font-bold mb-8 text-center">Our Commitment: The 18/2 Model</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-6 bg-white rounded-lg shadow border-l-4 border-green-500">
+                <h4 class="font-bold text-xl mb-2">₹18 for Relief</h4>
+                <p>Dedicated directly to food, medical supplies, and shelter for victims of floods and calamities.</p>
+            </div>
+            <div class="p-6 bg-white rounded-lg shadow border-l-4 border-blue-500">
+                <h4 class="font-bold text-xl mb-2">₹2 for Sustainability</h4>
+                <p>Used to cover platform maintenance, technology, and operations, ensuring we can respond when the next disaster strikes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="py-16 bg-gray-100 text-center">
+        <h3 class="text-3xl font-bold mb-6">Make a Contribution</h3>
+        <div class="max-w-md mx-auto bg-white p-8 rounded-xl shadow-lg">
+            <input type="number" placeholder="Enter Amount (e.g. 20)" class="w-full p-3 border rounded mb-4">
+            <button onclick="alert('Proceeding to Payment Gateway...')" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700">Donate</button>
+        </div>
+    </section>
+
+</body>
+</html>
